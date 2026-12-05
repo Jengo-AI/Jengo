@@ -120,7 +120,7 @@ Built specifically for developers and founders building digital products in Keny
 | 📱 Instagram | [@JengoAI](https://www.instagram.com/jengo.ai/) |
 | 📝 Substack | [FinTech Edge KE](https://substack.com/@FintechEdgeKE) |
 | 💬 Discord | [Community](https://discord.gg/n5tGFjXh) |
-| 🐙 GitHub | [JengoAI](https://github.com/JengoAI) |
+| 🐙 GitHub | [Jengo-AI](https://github.com/Jengo-AI) |
 | 🌐 All Links | [linktr.ee/JengoAI](https://linktr.ee/JengoAI) |
 
 </div>
@@ -146,3 +146,10 @@ Thanks for visiting! Explore the repos, join the community, and let's build some
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000,FFDD00&height=100&section=footer" width="100%"/>
 
 </div>
+
+
+## Project Repositories
+
+- [JengaForge](https://github.com/Jengo-AI/JengaForge) maintains the AI tools and models registry.
+- [Claude Code: From Beginner to Pro](https://github.com/Jengo-AI/ClaudeCode-beginner-to-pro) contains the course lessons and exercises.
+- [Kenya Legal Compliance Skill](https://github.com/Jengo-AI/Kenya-AI-Compliance-Claude-Skill) contains the installable skill and its source references.
