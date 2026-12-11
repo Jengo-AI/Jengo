@@ -32,6 +32,14 @@ We share daily generative AI content, powerful prompts, tools like **JengaForge*
 
 ---
 
+## Project Repositories
+
+- [JengaForge](https://github.com/Jengo-AI/JengaForge) maintains the AI tools and models registry.
+- [Claude Code: From Beginner to Pro](https://github.com/Jengo-AI/ClaudeCode-beginner-to-pro) contains the course lessons and exercises.
+- [Kenya Legal Compliance Skill](https://github.com/Jengo-AI/Kenya-AI-Compliance-Claude-Skill) contains the installable skill and its source references.
+
+---
+
 ## 🎯 About
 
 | | |
@@ -146,10 +154,3 @@ Thanks for visiting! Explore the repos, join the community, and let's build some
 <img src="https://capsule-render.vercel.app/api?type=waving&color=000000,FFDD00&height=100&section=footer" width="100%"/>
 
 </div>
-
-
-## Project Repositories
-
-- [JengaForge](https://github.com/Jengo-AI/JengaForge) maintains the AI tools and models registry.
-- [Claude Code: From Beginner to Pro](https://github.com/Jengo-AI/ClaudeCode-beginner-to-pro) contains the course lessons and exercises.
-- [Kenya Legal Compliance Skill](https://github.com/Jengo-AI/Kenya-AI-Compliance-Claude-Skill) contains the installable skill and its source references.
